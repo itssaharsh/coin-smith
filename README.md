@@ -1,5 +1,7 @@
 # Coin Smith
 
+Youtube:https://youtu.be/DxHh5aZSeP0
+
 Coin Smith is a Bitcoin PSBT transaction builder focused on safe coin selection and deterministic fee/change handling.
 
 It provides:
